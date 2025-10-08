@@ -1,0 +1,66 @@
+
+body {
+  font-family: Arial, sans-serif;
+  background: #ffe9dd;
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+
+.menu {
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 0 8px rgba(0,0,0,0.1);
+}
+.menu-item {
+  color: var(--main-orange);
+  padding: 14px 18px;
+  border-bottom: 1px solid #eee;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.1s;
+  text-decoration: none;
+}
+.menu-item:hover {
+  background: #ffe0d1;
+  transform: scale(1.02);
+}
+.menu-item .arrow {
+  color: #ff6a33;
+  font-weight: bold;
+}
+.profile-page-avatar {
+    width: 128px;
+    height: 128px;
+    border-radius: 50%;
+    border: 5px solid var(--white);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    object-fit: cover;
+}
+
+/* Botão de Edição de Foto */
+.edit-picture-button {
+    position: absolute;
+    bottom: 5px;
+    right: 5px;
+    
+    width: 28px !important;    
+    height: 28px !important;   
+    min-width: 28px !important; 
+    min-height: 28px !important;
+    padding: 0 !important;
+    
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid var(--card-bg-color);
+}
+.edit-picture-button img {
+    width: 14px !important;
+    height: 14px !important;
+    object-fit: contain;
+}

@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/dashboard.css">
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar navbar-expand-md">
+            <div class="container-fluid">
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar"
+                    aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+                    <img src="assets/images/icons_logo/menu_hamburguer.png" alt="Menu Hamburguer"
+                        class="hamburger-icon">
+                </button>
+
+                <a class="navbar-brand d-none d-md-block fw-bold" href="./index.html">
+                    <img src="assets/images/icons_logo/logo.png" alt="Swift Logo" class="swift-logo">
+                </a>
+
+                <span class="navbar-brand d-md-none fw-bold mx-auto text-main-orange" >Olá, Pedro!</span>
+
+                <div class="d-flex align-items-center d-md-none">
+                    <div class="dropdown me-3">
+                        <button class="btn btn-icon p-0" type="button" id="notificationDropdownMobile"
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                            <img src="assets/images/icons_logo/notificação.png" alt="Ícone de Notificações"
+                                class="header-icon">
+                            <span
+                                class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">2</span>
+                        </button>
+                        <ul class="dropdown-menu dropdown-menu-end notification-dropdown"
+                            aria-labelledby="notificationDropdownMobile">
+                            <li>
+                                <h6 class="dropdown-header">Notificações</h6>
+                            </li>
+                            <li><a class="dropdown-item" href="#"><strong>Novo Desafio!</strong><br><small
+                                        class="text-muted">Participe do desafio de vendas do mês.</small></a></li>
+                            <li><a class="dropdown-item" href="#"><strong>Parabéns!</strong><br><small
+                                        class="text-muted">Você alcançou o nível Ouro.</small></a></li>
+                            <li>
+                                <hr class="dropdown-divider">
+                            </li>
+                            <li><a class="dropdown-item text-center text-muted small" href="#">Ver todas</a></li>
+                        </ul>
+                    </div>
+                    <a href="assets/pages/perfil.html" class="btn btn-icon p-0">
+                        <img src="assets/images/profile/foto_perfil_padrao.png" alt="User Avatar"
+                            class="rounded-circle">
+                    </a>
+                </div>
+
+                <div class="collapse navbar-collapse" id="mainNavbar">
+                    <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                        <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="assets/pages/recompensas.html">Recompensas</a>
+                        </li>
+                        <li class="nav-item"><a class="nav-link" href="assets/pages/ranking.html">Ranking</a></li>
+                        <li class="nav-item"><a class="nav-link" href="assets/pages/feedback.html">Feedback</a></li>
+                        <li class="nav-item"><a class="nav-link" href="assets/pages/desafios.html">Desafios</a></li>
+                        <li class="nav-item"><a class="nav-link" href="assets/pages/perfil.html">Perfil</a></li>
+                        <li class="nav-item d-md-none"><a class="nav-link" href="assets/pages/configuracoes/index.html">Configurações</a></li>
+                    </ul>
+
+                    <div class="d-none d-md-flex align-items-center">
+                        <div class="dropdown me-3">
+                            <button class="btn btn-icon p-0" type="button" id="notificationDropdown"
+                                data-bs-toggle="dropdown" aria-expanded="false">
+                                <img src="assets/images/icons_logo/notificação.png" alt="Ícone de Notificações"
+                                    class="header-icon header-icon-notification">
+                                <span
+                                    class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">2</span>
+                            </button>
+                            <ul class="dropdown-menu dropdown-menu-end notification-dropdown"
+                                aria-labelledby="notificationDropdown">
+                                <li>
+                                    <h6 class="dropdown-header">Notificações</h6>
+                                </li>
+                                <li><a class="dropdown-item" href="#"><strong>Novo Desafio!</strong><br><small
+                                            class="text-muted">Participe do desafio de vendas do mês.</small></a></li>
+                                <li><a class="dropdown-item" href="#"><strong>Parabéns!</strong><br><small
+                                            class="text-muted">Você alcançou o nível Ouro.</small></a></li>
+                                <li>
+                                    <hr class="dropdown-divider">
+                                </li>
+                                <li><a class="dropdown-item text-center text-muted small" href="assets/pages/configuracoes/notificacoes.html">Ver todas</a></li>
+                            </ul>
+                        </div>
+
+                        <a href="assets/pages/configuracoes/index.html" class="btn btn-icon p-0">
+                            <img src="assets/images/icons_logo/settings.png" alt="Ícone de Configurações"
+                                class="header-icon">
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container py-4">
+        <div class="text-center d-none d-md-block mb-4">
+            <h1 class="h4 fw-bold text-main-orange">
+                <a href="assets/pages/perfil.html" class="text-decoration-none">
+                    <img src="assets/images/profile/foto_perfil_padrao.png" alt="User Avatar"
+                        class="rounded-circle me-2">
+                </a>
+                Olá, Pedro!
+            </h1>
+        </div>
+
+        <a href="assets/pages/desafios.html" class="card-link">
+            <div class="card custom-card p-3 mb-4">
+                <div class="d-flex align-items-center">
+                    <img src="assets/images/badges/badge_ouro.png" alt="Medalha de Ouro" class="card-icon me-3">
+                    <div class="w-100">
+                        <div class="d-flex justify-content-between align-items-center">
+                            <h2 class="h4 mb-0 fw-bold text-main-orange">Ouro</h2>
+                            <span class="text-muted small">5/10 Desafios</span>
+                        </div>
+                        <div class="progress mt-2" style="height: 10px;">
+                            <div class="progress-bar" role="progressbar" style="width: 50%;"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </a>
+
+        <div class="row g-4">
+            <div class="col-md-6">
+                <div class="card custom-card p-3 h-100 d-flex flex-column">
+                    <h3 class="h5 fw-bold mb-3 text-main-orange">Desafios Ativos</h3>
+                    <div class="flex-grow-1 d-flex flex-column gap-3">
+                        <a href="assets/pages/desafios.html" class="card-link d-block flex-fill">
+                            <div class="card challenge-card p-3 h-100">
+                                <div class="d-flex justify-content-between align-items-center h-100">
+                                    <div class="w-75 d-flex flex-column justify-content-center">
+                                        <h4 class="h6 fw-bold">Realize 10 Cross-Sells</h4>
+                                        <p class="text-muted small mb-1">Você já completou 8/10 Cross-Sells!</p>
+                                        <div class="progress mt-2" style="height: 10px;">
+                                            <div class="progress-bar" role="progressbar" style="width: 80%;"></div>
+                                        </div>
+                                    </div>
+                                    <img src="assets/images/badges/medalha_desafio.png" alt="Ícone de Desafio"
+                                        class="card-icon-small">
+                                </div>
+                            </div>
+                        </a>
+                        <a href="assets/pages/desafios.html" class="card-link d-block flex-fill">
+                            <div class="card challenge-card p-3 h-100">
+                                <div class="d-flex justify-content-between align-items-center h-100">
+                                    <div class="w-75 d-flex flex-column justify-content-center">
+                                        <h4 class="h6 fw-bold">Venda R$ 500,00</h4>
+                                        <p class="text-muted small mb-1">Você já vendeu R$ 420,00!</p>
+                                        <div class="progress mt-2" style="height: 10px;">
+                                            <div class="progress-bar" role="progressbar" style="width: 84%;"></div>
+                                        </div>
+                                    </div>
+                                    <img src="assets/images/badges/medalha_desafio.png" alt="Ícone de Desafio"
+                                        class="card-icon-small">
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <div class="d-flex flex-column h-100 gap-4">
+                    <a href="assets/pages/feedback.html" class="card-link flex-fill">
+                        <div class="card custom-card text-center p-3 h-100">
+                            <h4 class="h6 fw-bold mb-2 text-main-orange">Feedback</h4>
+                            <img src="assets/images/icons_logo/feedback.png" alt="Ícone de Feedback"
+                                class="card-icon-large my-auto mx-auto">
+                        </div>
+                    </a>
+                    <a href="assets/pages/desafios.html" class="card-link flex-fill">
+                        <div class="card custom-card text-center p-3 h-100">
+                            <h4 class="h6 fw-bold mb-2 text-main-orange">Desafios</h4>
+                            <img src="assets/images/icons_logo/desafio.png" alt="Ícone de Desafios"
+                                class="card-icon-large my-auto mx-auto">
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="row g-4 mt-0 mt-md-4">
+            <div class="col-md-6">
+                <div class="card custom-card tall-card p-3 h-100">
+                    <div class="d-flex justify-content-between align-items-center mb-3">
+                        <h4 class="h5 fw-bold text-main-orange mb-0">Ranking</h4>
+                        <a href="assets/pages/ranking.html" class="text-muted small text-decoration-none">Ver Tudo</a>
+                    </div>
+                    <div class="ranking-list">
+                        <div class="ranking-item">
+                            <div class="ranking-info">
+                                <span class="ranking-position">1º</span>
+                                <img src="assets/images/profile/carlos_tozzi.png" alt="Avatar Carlos Tozzi"
+                                    class="ranking-avatar">
+                                <span class="ranking-name">Carlos Tozzi</span>
+                            </div>
+                            <div class="ranking-score">
+                                <span class="score-number">42/50</span>
+                                <span class="score-label">Desafios</span>
+                            </div>
+                        </div>
+                        <div class="ranking-item">
+                            <div class="ranking-info">
+                                <span class="ranking-position">2º</span>
+                                <img src="assets/images/profile/joao_pedro.png" alt="Avatar João Pedro"
+                                    class="ranking-avatar">
+                                <span class="ranking-name">João Pedro</span>
+                            </div>
+                            <div class="ranking-score">
+                                <span class="score-number">39/50</span>
+                                <span class="score-label">Desafios</span>
+                            </div>
+                        </div>
+                        <div class="ranking-item">
+                            <div class="ranking-info">
+                                <span class="ranking-position">3º</span>
+                                <img src="assets/images/profile/sara_magno.png" alt="Avatar Sara Magno"
+                                    class="ranking-avatar">
+                                <span class="ranking-name">Sara Magno</span>
+                            </div>
+                            <div class="ranking-score">
+                                <span class="score-number">37/50</span>
+                                <span class="score-label">Desafios</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <a href="assets/pages/recompensas.html" class="card-link h-100">
+                    <div class="card custom-card tall-card p-3 h-100 d-flex flex-column">
+                        <div>
+                            <h4 class="h5 fw-bold text-main-orange">Recompensas</h4>
+                            <p class="text-muted">Acompanhe as recompensas disponíveis para você.</p>
+                        </div>
+
+                        <div>
+                            <div class="d-flex align-items-center recompensas-name">
+                                <img src="assets/images/recompensas/gift_card_amazon.jpg" alt="Ícone de Recompensas"
+                                    class="card-icon-recompensas me-3">
+                                <span>Vale-Presente Amazon</span>
+                            </div>
+
+                            <hr class="hr-custom my-3">
+
+                            <div class="d-flex align-items-center recompensas-name">
+                                <img src="assets/images/recompensas/alura_logo.png" alt="Ícone de Recompensas"
+                                    class="card-icon-recompensas me-3">
+                                <span>1 ano de Alura</span>
+                            </div>
+
+                            <hr class="hr-custom my-3">
+
+                            <div class="d-flex align-items-center recompensas-name">
+                                <img src="assets/images/recompensas/kit_churrasco.webp" alt="Ícone de Recompensas"
+                                    class="card-icon-recompensas me-3">
+                                <span>Kit churrasco</span>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </main>
+
+    <footer class="container py-3 mt-4">
+        <hr>
+        <div class="d-flex justify-content-between align-items-center">
+            <p class="text-muted small mb-0">&copy; 2025 Projeto Swift. FIAP - Análise e Desenvolvimento de Sistemas</p>
+            <ul class="list-inline mb-0">
+                <li class="list-inline-item"><a href="#" class="text-muted">Privacidade</a></li>
+                <li class="list-inline-item"><a href="#" class="text-muted">Termos</a></li>
+                <li class="list-inline-item"><a href="#" class="text-muted">Contato</a></li>
+            </ul>
+        </div>
+    </footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

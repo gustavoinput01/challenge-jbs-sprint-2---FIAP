@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Swift - Feedback</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../../assets/css/styles.css">
+    <link rel="stylesheet" href="../../assets/css/feedback.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar navbar-expand-md">
+            <div class="container-fluid">
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar"
+                    aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+                    <img src="../../assets/images/icons_logo/menu_hamburguer.png" alt="Menu Hamburguer"
+                        class="hamburger-icon">
+                </button>
+
+                <a class="navbar-brand d-none d-md-block fw-bold" href="../../index.html">
+                    <img src="../../assets/images/icons_logo/logo.png" alt="Swift Logo" class="swift-logo">
+                </a>
+
+                <span class="navbar-brand d-md-none fw-bold mx-auto text-main-orange">Olá, Pedro!</span>
+
+                <div class="d-flex align-items-center d-md-none">
+                    <div class="dropdown me-3">
+                        <button class="btn btn-icon p-0" type="button" id="notificationDropdownMobile"
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                            <img src="../../assets/images/icons_logo/notificação.png" alt="Ícone de Notificações"
+                                class="header-icon">
+                            <span
+                                class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">2</span>
+                        </button>
+                        <ul class="dropdown-menu dropdown-menu-end notification-dropdown"
+                            aria-labelledby="notificationDropdownMobile">
+                            <li>
+                                <h6 class="dropdown-header">Notificações</h6>
+                            </li>
+                            <li><a class="dropdown-item" href="#"><strong>Novo Desafio!</strong><br><small
+                                        class="text-muted">Participe do desafio de vendas do mês.</small></a></li>
+                            <li><a class="dropdown-item" href="#"><strong>Parabéns!</strong><br><small
+                                        class="text-muted">Você alcançou o nível Ouro.</small></a></li>
+                            <li>
+                                <hr class="dropdown-divider">
+                            </li>
+                            <li><a class="dropdown-item text-center text-muted small" href="#">Ver todas</a></li>
+                        </ul>
+                    </div>
+                    <a href="../../assets/pages/perfil.html" class="btn btn-icon p-0">
+                        <img src="../../assets/images/profile/foto_perfil_padrao.png" alt="User Avatar"
+                            class="rounded-circle">
+                    </a>
+                </div>
+
+                <div class="collapse navbar-collapse" id="mainNavbar">
+                    <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                        <li class="nav-item"><a class="nav-link" href="../../index.html">Home</a></li>
+                        <li class="nav-item"><a class="nav-link"
+                                href="../../assets/pages/recompensas.html">Recompensas</a>
+                        </li>
+                        <li class="nav-item"><a class="nav-link" href="../../assets/pages/ranking.html">Ranking</a></li>
+                        <li class="nav-item"><a class="nav-link active" href="../../assets/pages/feedback.html">Feedback</a></li>
+                        <li class="nav-item"><a class="nav-link" href="../../assets/pages/desafios.html">Desafios</a>
+                        </li>
+                        <li class="nav-item"><a class="nav-link" href="../../assets/pages/perfil.html">Perfil</a>
+                        </li>
+                        <li class="nav-item d-md-none"><a class="nav-link"
+                                href="../../assets/pages/configuracoes/index.html">Configurações</a></li>
+                    </ul>
+
+                    <div class="d-none d-md-flex align-items-center">
+                        <div class="dropdown me-3">
+                            <button class="btn btn-icon p-0" type="button" id="notificationDropdown"
+                                data-bs-toggle="dropdown" aria-expanded="false">
+                                <img src="../../assets/images/icons_logo/notificação.png" alt="Ícone de Notificações"
+                                    class="header-icon header-icon-notification">
+                                <span
+                                    class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">2</span>
+                            </button>
+                            <ul class="dropdown-menu dropdown-menu-end notification-dropdown"
+                                aria-labelledby="notificationDropdown">
+                                <li>
+                                    <h6 class="dropdown-header">Notificações</h6>
+                                </li>
+                                <li><a class="dropdown-item" href="#"><strong>Novo Desafio!</strong><br><small
+                                            class="text-muted">Participe do desafio de vendas do mês.</small></a></li>
+                                <li><a class="dropdown-item" href="#"><strong>Parabéns!</strong><br><small
+                                            class="text-muted">Você alcançou o nível Ouro.</small></a></li>
+                                <li>
+                                    <hr class="dropdown-divider">
+                                </li>
+                                <li><a class="dropdown-item text-center text-muted small"
+                                        href="../../assets/pages/configuracoes/notificacoes.html">Ver todas</a></li>
+                            </ul>
+                        </div>
+
+                        <a href="../../assets/pages/configuracoes/index.html" class="btn btn-icon p-0">
+                            <img src="../../assets/images/icons_logo/settings.png" alt="Ícone de Configurações"
+                                class="header-icon">
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container py-5">
+
+        <div class="text-center mb-5">
+            <h1 class="display-5 fw-bold text-main-orange">Painel de Feedback</h1>
+            <p class="text-muted">Veja como seu desempenho está sendo avaliado.</p>
+        </div>
+
+        <div class="card custom-card p-4 mb-5">
+            <div class="row align-items-center">
+                <div class="col-md-4 text-center">
+                    <div class="overall-score">4.8</div>
+                    <div class="star-rating">
+                        <span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span
+                            class="star-empty">&#9733;</span>
+                    </div>
+                    <div class="text-muted small mt-2">Média Geral</div>
+                </div>
+                <div class="col-md-8">
+                    <h4 class="fw-bold">Excelente Desempenho!</h4>
+                    <p class="mb-0">Sua avaliação geral está acima da média da equipe este mês. Continue com o ótimo
+                        trabalho nos desafios de atendimento para alcançar a nota máxima!</p>
+                </div>
+            </div>
+        </div>
+
+        <h2 class="h4 fw-bold text-main-orange mb-3">Feedback por Categoria</h2>
+        <div class="row g-4">
+            <div class="col-12 col-md-6">
+                <div class="feedback-category-card">
+                    <div class="d-flex justify-content-between mb-1">
+                        <h6 class="fw-bold mb-0">Atendimento ao Cliente</h6>
+                        <span class="text-muted fw-semibold">9.5 / 10</span>
+                    </div>
+                    <div class="progress" style="height: 8px;">
+                        <div class="progress-bar" role="progressbar" style="width: 95%;"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-md-6">
+                <div class="feedback-category-card">
+                    <div class="d-flex justify-content-between mb-1">
+                        <h6 class="fw-bold mb-0">Proatividade</h6>
+                        <span class="text-muted fw-semibold">9.0 / 10</span>
+                    </div>
+                    <div class="progress" style="height: 8px;">
+                        <div class="progress-bar" role="progressbar" style="width: 90%;"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-md-6">
+                <div class="feedback-category-card">
+                    <div class="d-flex justify-content-between mb-1">
+                        <h6 class="fw-bold mb-0">Trabalho em Equipe</h6>
+                        <span class="text-muted fw-semibold">9.2 / 10</span>
+                    </div>
+                    <div class="progress" style="height: 8px;">
+                        <div class="progress-bar" role="progressbar" style="width: 92%;"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-md-6">
+                <div class="feedback-category-card">
+                    <div class="d-flex justify-content-between mb-1">
+                        <h6 class="fw-bold mb-0">Conhecimento Técnico</h6>
+                        <span class="text-muted fw-semibold">8.8 / 10</span>
+                    </div>
+                    <div class="progress" style="height: 8px;">
+                        <div class="progress-bar" role="progressbar" style="width: 88%;"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <h2 class="h4 fw-bold text-main-orange mt-5 mb-3">Comentários Recentes</h2>
+        <div class="list-group">
+            <div class="list-group-item">
+                <p class="mb-1">"Excelente iniciativa ao sugerir a nova abordagem no projeto X. Ajudou muito a equipe a
+                    destravar!"</p>
+                <small class="text-muted">Feedback de <strong>Ana Costa</strong> em 30/09/2025</small>
+            </div>
+            <div class="list-group-item">
+                <p class="mb-1">"O atendimento ao cliente Y foi impecável, recebemos um elogio formal sobre sua
+                    condução."</p>
+                <small class="text-muted">Feedback de <strong>Gerência</strong> em 28/09/2025</small>
+            </div>
+            <div class="list-group-item">
+                <p class="mb-1">"Ótima colaboração na tarefa em dupla, muito solícito e comunicativo."</p>
+                <small class="text-muted">Feedback de <strong>Carlos Souza</strong> em 25/09/2025</small>
+            </div>
+        </div>
+
+    </main>
+
+    <footer class="container py-3 mt-4">
+        <hr>
+        <div class="d-flex justify-content-between align-items-center">
+            <p class="text-muted small mb-0">&copy; 2025 Projeto Swift. FIAP - Análise e Desenvolvimento de Sistemas</p>
+            <ul class="list-inline mb-0">
+                <li class="list-inline-item"><a href="#" class="text-muted">Privacidade</a></li>
+                <li class="list-inline-item"><a href="#" class="text-muted">Termos</a></li>
+                <li class="list-inline-item"><a href="#" class="text-muted">Contato</a></li>
+            </ul>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>

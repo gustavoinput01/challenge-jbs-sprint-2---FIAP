@@ -1,0 +1,37 @@
+.desafio-card {
+    background-color: var(--white);
+    border-radius: 15px;
+    padding: 1.5rem;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.badge-icon {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+}
+.desafio-points {
+    background-color: var(--bg-color);
+    color: var(--main-orange);
+    font-weight: 700;
+    font-size: 0.8rem;
+    padding: 0.25rem 0.75rem;
+    border-radius: 20px;
+    white-space: nowrap;
+}
+
+.desafio-card.concluido {
+    opacity: 0.7;
+}
+
+.desafio-card.concluido h5 {
+    text-decoration: line-through;
+}
+
+.desafio-card.concluido .progress-bar {
+    background-color: #198754;
+}

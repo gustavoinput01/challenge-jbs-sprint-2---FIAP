@@ -1,0 +1,86 @@
+.profile-page-avatar {
+    width: 128px;
+    height: 128px;
+    border-radius: 50%;
+    border: 5px solid var(--white);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    object-fit: cover;
+}
+
+/* Botão de Edição de Foto */
+.edit-picture-button {
+    position: absolute;
+    bottom: 5px;
+    right: 5px;
+    
+    width: 28px !important;    
+    height: 28px !important;   
+    min-width: 28px !important; 
+    min-height: 28px !important;
+    padding: 0 !important;
+    
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid var(--card-bg-color);
+}
+.edit-picture-button img {
+    width: 14px !important;
+    height: 14px !important;
+    object-fit: contain;
+}
+
+/* Card de Status */
+.stats-card {
+    background-color: var(--secondary-orange);
+    color: var(--white);
+    border-radius: 20px;
+    padding: 1rem;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.stat-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    position: relative;
+    flex: 1;
+}
+.stat-item:not(:last-child)::after {
+    content: '';
+    position: absolute;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    height: 60%;
+    width: 1px;
+    background-color: rgba(255, 255, 255, 0.4);
+}
+.stat-icon {
+    height: 40px;
+    margin-bottom: 0.5rem;
+}
+.stat-value {
+    font-weight: 700;
+    font-size: 1.1rem;
+}
+.stat-label {
+    font-size: 0.75rem;
+    font-weight: 500;
+    opacity: 0.9;
+}
+
+/* Estilo para as imagens das insígnias */
+.img-badge {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+    border-radius: 15px;
+}
+
+.badge-name {
+    color: var(--text-grey);
+    font-weight: 600;
+}

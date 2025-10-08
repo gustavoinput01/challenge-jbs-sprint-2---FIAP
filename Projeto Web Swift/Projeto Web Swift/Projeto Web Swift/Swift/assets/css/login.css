@@ -1,0 +1,120 @@
+
+.login-body {
+    background-color: var(--bg-color);
+    font-family: 'Poppins', sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 1rem;
+}
+
+.login-container {
+    width: 100%;
+    max-width: 420px;
+    background-color: var(--bg-color);
+    border-radius: 30px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+.login-header {
+    background-color: var(--main-orange);
+    padding: 2.5rem 1rem;
+    text-align: center;
+    border-bottom-left-radius: 50% 20%;
+    border-bottom-right-radius: 50% 20%;
+}
+
+.login-logo {
+    max-width: 180px;
+}
+
+.login-form {
+    position: relative;
+    padding: 4rem 2rem 1.5rem 2rem;
+}
+
+.login-avatar {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 80px;
+    height: 80px;
+    background-color: var(--main-orange);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 5px solid var(--bg-color);
+}
+
+.login-avatar img {
+    width: 100%;              
+    height: 100%;             
+    object-fit: cover;        
+    border-radius: 50%;       
+}
+
+.login-form .form-control {
+    background-color: var(--white);
+    border: 2px solid var(--card-bg-color);
+    border-radius: 50px;
+    padding: 0.75rem 1.5rem;
+    text-align: center;
+    font-weight: 600;
+    color: var(--text-grey);
+    transition: all 0.3s ease;
+}
+
+.login-form .form-control:focus {
+    background-color: var(--white);
+    border-color: var(--main-orange);
+    box-shadow: 0 0 0 0.25rem rgba(230, 74, 25, 0.25);
+    color: #333;
+}
+
+.login-form .form-check-label {
+    color: var(--text-grey);
+}
+
+.login-form .form-check-input:checked {
+    background-color: var(--main-orange);
+    border-color: var(--main-orange);
+}
+
+.btn-login {
+    background-color: var(--main-orange);
+    color: var(--white);
+    border: none;
+    border-radius: 50px;
+    padding: 0.75rem;
+    font-weight: 700;
+    font-size: 1.1rem;
+    transition: all 0.3s ease;
+}
+
+.btn-login:hover {
+    background-color: #d84315; /* Laranja mais escuro */
+    color: var(--white);
+}
+
+.login-links {
+    text-align: center;
+    margin-top: 1.5rem;
+}
+
+.login-links .link-ajuda {
+    color: var(--text-grey);
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+
+.login-links .link-ajuda:hover {
+    color: var(--main-orange);
+}
+
+.login-links hr {
+    border-color: var(--card-bg-color);
+}

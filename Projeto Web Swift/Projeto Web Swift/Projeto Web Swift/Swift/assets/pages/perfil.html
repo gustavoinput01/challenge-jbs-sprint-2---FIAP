@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Componentes de Perfil</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../../assets/css/perfil.css">
+    <link rel="stylesheet" href="../../assets/css/styles.css">
+
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar navbar-expand-md">
+            <div class="container-fluid">
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar"
+                    aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+                    <img src="../../assets/images/icons_logo/menu_hamburguer.png" alt="Menu Hamburguer"
+                        class="hamburger-icon">
+                </button>
+
+                <a class="navbar-brand d-none d-md-block fw-bold" href="../../index.html">
+                    <img src="../../assets/images/icons_logo/logo.png" alt="Swift Logo" class="swift-logo">
+                </a>
+
+                <span class="navbar-brand d-md-none fw-bold mx-auto text-main-orange">Olá, Pedro!</span>
+
+                <div class="d-flex align-items-center d-md-none">
+                    <div class="dropdown me-3">
+                        <button class="btn btn-icon p-0" type="button" id="notificationDropdownMobile"
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                            <img src="../../assets/images/icons_logo/notificação.png" alt="Ícone de Notificações"
+                                class="header-icon">
+                            <span
+                                class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">2</span>
+                        </button>
+                        <ul class="dropdown-menu dropdown-menu-end notification-dropdown"
+                            aria-labelledby="notificationDropdownMobile">
+                            <li>
+                                <h6 class="dropdown-header">Notificações</h6>
+                            </li>
+                            <li><a class="dropdown-item" href="#"><strong>Novo Desafio!</strong><br><small
+                                        class="text-muted">Participe do desafio de vendas do mês.</small></a></li>
+                            <li><a class="dropdown-item" href="#"><strong>Parabéns!</strong><br><small
+                                        class="text-muted">Você alcançou o nível Ouro.</small></a></li>
+                            <li>
+                                <hr class="dropdown-divider">
+                            </li>
+                            <li><a class="dropdown-item text-center text-muted small" href="#">Ver todas</a></li>
+                        </ul>
+                    </div>
+                    <a href="../../assets/pages/perfil.html" class="btn btn-icon p-0">
+                        <img src="../../assets/images/profile/foto_perfil_padrao.png" alt="User Avatar"
+                            class="rounded-circle">
+                    </a>
+                </div>
+
+                <div class="collapse navbar-collapse" id="mainNavbar">
+                    <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                        <li class="nav-item"><a class="nav-link" href="../../index.html">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="../../assets/pages/recompensas.html">Recompensas</a>
+                        </li>
+                        <li class="nav-item"><a class="nav-link" href="../../assets/pages/ranking.html">Ranking</a></li>
+                        <li class="nav-item"><a class="nav-link" href="../../assets/pages/feedback.html">Feedback</a></li>
+                        <li class="nav-item"><a class="nav-link" href="../../assets/pages/desafios.html">Desafios</a></li>
+                        <li class="nav-item"><a class="nav-link active" href="../../assets/pages/perfil.html">Perfil</a></li>
+                        <li class="nav-item d-md-none"><a class="nav-link"
+                                href="../../assets/pages/configuracoes/index.html">Configurações</a></li>
+                    </ul>
+
+                    <div class="d-none d-md-flex align-items-center">
+                        <div class="dropdown me-3">
+                            <button class="btn btn-icon p-0" type="button" id="notificationDropdown"
+                                data-bs-toggle="dropdown" aria-expanded="false">
+                                <img src="../../assets/images/icons_logo/notificação.png" alt="Ícone de Notificações"
+                                    class="header-icon header-icon-notification">
+                                <span
+                                    class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">2</span>
+                            </button>
+                            <ul class="dropdown-menu dropdown-menu-end notification-dropdown"
+                                aria-labelledby="notificationDropdown">
+                                <li>
+                                    <h6 class="dropdown-header">Notificações</h6>
+                                </li>
+                                <li><a class="dropdown-item" href="#"><strong>Novo Desafio!</strong><br><small
+                                            class="text-muted">Participe do desafio de vendas do mês.</small></a></li>
+                                <li><a class="dropdown-item" href="#"><strong>Parabéns!</strong><br><small
+                                            class="text-muted">Você alcançou o nível Ouro.</small></a></li>
+                                <li>
+                                    <hr class="dropdown-divider">
+                                </li>
+                                <li><a class="dropdown-item text-center text-muted small"
+                                        href="../../assets/pages/configuracoes/notificacoes.html">Ver todas</a></li>
+                            </ul>
+                        </div>
+
+                        <a href="../../assets/pages/configuracoes/index.html" class="btn btn-icon p-0">
+                            <img src="../../assets/images/icons_logo/settings.png" alt="Ícone de Configurações"
+                                class="header-icon">
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <div class="container py-5">
+        <div class="row g-4 align-items-stretch">
+
+            <div class="col-12 col-lg-4">
+                <div class="card custom-card p-4 text-center h-100">
+
+                    <div class="position-relative d-inline-block mx-auto mb-3">
+                        <img src="../../assets/images/profile/foto_perfil_padrao.png" alt="Foto de Perfil"
+                            class="profile-page-avatar" id="profile-picture">
+                        <button class="btn btn-light btn-sm rounded-circle edit-picture-button" id="edit-picture-btn"
+                            title="Trocar foto">
+                            <img src="../../assets/images/icons_logo/editar_foto.png" alt="Editar">
+                        </button>
+                        <input type="file" id="file-input" class="d-none" accept="image/*">
+                    </div>
+
+                    <h3 class="h4 text-main-orange fw-bolder">Pedro Silva</h3>
+
+                    <div class="stats-card mt-4">
+                        <div class="stat-item">
+                            <img src="../../assets/images/badges/badge_desafios.png" class="stat-icon" alt="Ícone Desafios">
+                            <span class="stat-label">Desafios</span>
+                            <span class="stat-value">20/50</span>
+                        </div>
+                        <div class="stat-item">
+                            <img src="../../assets/images/badges/badge_ouro.png" class="stat-icon" alt="Ícone Nível">
+                            <span class="stat-label">Nível</span>
+                            <span class="stat-value">Ouro</span>
+                        </div>
+                        <div class="stat-item">
+                            <img src="../../assets/images/badges/medalha_desafio.png" class="stat-icon" alt="Ícone Ranking">
+                            <span class="stat-value mt-2">12º Lugar</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-lg-8">
+                <div class="card custom-card p-4 h-100">
+
+                    <section>
+                        <h4 class="h5 fw-bold text-main-orange mb-3">Insígnias</h4>
+                        <div class="row row-cols-3 g-4 text-center">
+                            <div class="col"><img src="../../assets/images/badges/cross_sell_prata.png"
+                                    alt="Insígnia Cross-Sell Prata" class="img-fluid img-badge"><span
+                                    class="d-block small mt-2 badge-name">Cross-Sell Prata</span></div>
+                            <div class="col"><img src="../../assets/images/badges/vendedor_nato.png"
+                                    alt="Insígnia Vendedor Nato" class="img-fluid img-badge"><span
+                                    class="d-block small mt-2 badge-name">Vendedor Nato!</span></div>
+                            <div class="col"><img src="../../assets/images/badges/um_ano_de_swift.png"
+                                    alt="Insígnia 1 ano de Swift" class="img-fluid img-badge"><span
+                                    class="d-block small mt-2 badge-name">1 ano de Swift</span></div>
+                            <div class="col"><img src="../../assets/images/badges/vendedor_bronze.png"
+                                    alt="Insígnia Vendedor Bronze" class="img-fluid img-badge"><span
+                                    class="d-block small mt-2 badge-name">Vendedor Bronze</span></div>
+                            <div class="col"><img src="../../assets/images/badges/vendedor_prata.png"
+                                    alt="Insígnia Vendedor Prata" class="img-fluid img-badge"><span
+                                    class="d-block small mt-2 badge-name">Vendedor Prata</span></div>
+                            <div class="col"><img src="../../assets/images/badges/aprendiz.png" alt="Insígnia Aprendiz"
+                                    class="img-fluid img-badge"><span
+                                    class="d-block small mt-2 badge-name">Aprendiz</span></div>
+                        </div>
+                    </section>
+
+                    <hr class="my-4">
+
+                    <section>
+                        <h4 class="h5 fw-bold text-main-orange mb-3">Status</h4>
+                        <p class="mb-1 fw-semibold">Nível Atual: Ouro</p>
+                        <div class="progress" style="height: 10px;">
+                            <div class="progress-bar" role="progressbar" style="width: 75%;"></div>
+                        </div>
+                        <p class="text-muted small mt-2">75% para o próximo nível</p>
+                    </section>
+                </div>
+            </div>
+        </div>
+    </div>
+    <footer class="container py-3 mt-4">
+        <hr>
+        <div class="d-flex justify-content-between align-items-center">
+            <p class="text-muted small mb-0">&copy; 2025 Projeto Swift. FIAP - Análise e Desenvolvimento de Sistemas</p>
+            <ul class="list-inline mb-0">
+                <li class="list-inline-item"><a href="#" class="text-muted">Privacidade</a></li>
+                <li class="list-inline-item"><a href="#" class="text-muted">Termos</a></li>
+                <li class="list-inline-item"><a href="#" class="text-muted">Contato</a></li>
+            </ul>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../../assets/js/perfil.js"></script>
+</body>
+
+</html>

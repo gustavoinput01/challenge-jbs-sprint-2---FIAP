@@ -1,0 +1,145 @@
+/* Cards */
+.custom-card {
+    background-color: var(--card-bg-color);
+    border: none;
+    border-radius: 20px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s ease;
+}
+
+.card-link {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+}
+
+.card-link:hover .custom-card {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.tall-card {
+    min-height: 200px;
+    display: flex;
+    flex-direction: column;
+}
+
+.challenge-card {
+    background-color: var(--bg-color);
+    border: 1px solid #FAD9C9;
+    border-radius: 15px;
+    transition: all 0.3s ease;
+}
+
+.card-link:hover .challenge-card {
+    border-color: var(--main-orange);
+}
+
+.text-muted {
+    color: var(--text-grey) !important;
+}
+
+.card-icon {
+    height: 90px;
+    width: 90px;
+    object-fit: contain;
+}
+
+.card-icon-small {
+    height: 45px;
+    width: 45px;
+    object-fit: contain;
+}
+
+.card-icon-large {
+    height: 64px;
+    width: 64px;
+    object-fit: contain;
+}
+
+.card-icon-recompensas {
+    height: 48px;
+    width: 48px;
+    border-radius: 10px;
+    object-fit: contain;
+}
+
+.recompensas-name {
+    color: var(--main-orange);
+    font-weight: 700;
+}
+
+
+/* Barra de progressão */
+.progress {
+    background-color: var(--progress-track-color);
+    border-radius: 10px;
+}
+
+.progress-bar {
+    background-color: var(--main-orange);
+    border-radius: 10px;
+}
+
+/*Linha */
+.hr-custom {
+    border: 0;
+    height: 1px;
+    background-color: var(--progress-track-color);
+    opacity: 1;
+}
+
+/* Ranking Card */
+.ranking-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--bg-color);
+    border-radius: 12px;
+    padding: 0.75rem 1rem;
+    margin-bottom: 0.75rem;
+}
+
+.ranking-item:last-child {
+    margin-bottom: 0;
+}
+
+.ranking-info {
+    display: flex;
+    align-items: center;
+}
+
+.ranking-position {
+    color: var(--main-orange);
+    font-weight: 700;
+    font-size: 1.2rem;
+    width: 35px;
+}
+
+.ranking-avatar {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    margin-right: 1rem;
+}
+
+.ranking-name {
+    color: var(--main-orange);
+    font-weight: 700;
+}
+
+.ranking-score {
+    text-align: right;
+}
+
+.score-number {
+    color: var(--main-orange);
+    font-weight: 700;
+    font-size: 1.2rem;
+    display: block;
+}
+
+.score-label {
+    color: var(--text-grey);
+    font-size: 0.8rem;
+}

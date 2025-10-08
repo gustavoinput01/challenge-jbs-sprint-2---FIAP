@@ -1,0 +1,81 @@
+
+/* Card de Pontos */
+.points-card {
+    background: linear-gradient(90deg, var(--main-orange), #F09A5E);
+    color: var(--white);
+    border-radius: 20px;
+    padding: 1.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 8px 20px rgba(251, 191, 36, 0.3);
+}
+
+.points-icon-wrapper {
+    background-color: rgba(255, 255, 255, 0.2);
+    border-radius: 50%;
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.points-icon-wrapper img {
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+}
+
+/* Card de Recompensa */
+.reward-card {
+    border: none;
+    border-radius: 20px;
+    background-color: var(--white);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s ease;
+}
+
+.reward-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.reward-card .card-img-top {
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    height: 200px;
+    object-fit: cover;
+}
+
+/* Botão de Resgatar */
+.btn-redeem {
+    background-color: var(--main-orange);
+    color: var(--white);
+    font-weight: 600;
+    border-radius: 10px;
+    padding: 0.75rem;
+    transition: all 0.3s ease;
+}
+
+.btn-redeem:hover {
+    background-color: #d84315;
+    color: var(--white);
+    transform: scale(1.02);
+}
+
+/* Lista de Resgates Recentes */
+.recent-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 0;
+    border-bottom: 1px solid var(--bg-color);
+}
+.recent-item:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+.recent-item:first-child {
+    padding-top: 0;
+}
